@@ -1,0 +1,4 @@
+- /info/list/module —> Récupérer les modules courant avec en clef les ID et en valeur les noms des modules (pour l’affichage)
+- /info/koncentrator —> Récupérer des infos sur le koncentrator (version, nom)
+- /hello-world —> Juste pour vérifier la connexion, mais ça va vite dégager
+- /module/<module_id>/content —> Récupérer le contenu d’un module
